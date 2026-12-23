@@ -2,9 +2,9 @@
 
 # Abo-Elmakarem Shohoud (Karem Shohoud)
 
-### CTO @ Ailigent · Full-Stack Engineer · Rust · TypeScript · Python · Flutter
+### AI Trainer & Consultant · CTO @ Ailigent · Rust · TypeScript · Python · Flutter
 
-*I build fast, native software and AI automation for companies in Egypt, the UAE and Saudi Arabia.*
+*I train companies in Egypt and the Gulf to use ChatGPT and Claude on real work, and I build fast, native software and AI products.*
 
 [![Website](https://img.shields.io/badge/aboelmakarem.pro-ff3b1f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aboelmakarem.pro)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abo-el-makarem-shohoud-745367244)
@@ -17,10 +17,10 @@
 
 ## About me
 
+- **AI Trainer & Consultant**: [corporate AI training](https://aboelmakarem.pro/ai-training) for employees and leadership teams in [Egypt](https://aboelmakarem.pro/corporate-ai-training-egypt), Saudi Arabia and the UAE, in Arabic or English, plus [digital transformation](https://aboelmakarem.pro/digital-transformation) consulting.
 - **Chief Technology Officer at [Ailigent](https://ailigent.ai)**: I lead the architecture, cloud and delivery of three production AI SaaS products: [Tornix.ai](https://tornix.ai) (AI project management with a CPM scheduling engine), [Oravex.app](https://oravex.app) (natural-language ERP on Odoo 18) and [Costra.net](https://costra.net) (AI construction cost estimation).
 - **Hands-on full-stack engineer** across TypeScript/Next.js, Python/FastAPI, Rust, Flutter/Dart and Qt/QML, with Docker, GitHub Actions and AWS for DevOps.
 - **AI agents and automation**: voice agents with LiveKit and the OpenAI Realtime API, MCP servers, Claude Code skills.
-- **Independent consultant and corporate AI trainer**: [digital transformation](https://aboelmakarem.pro/digital-transformation) and [AI training for teams](https://aboelmakarem.pro/ai-training), in Arabic or English.
 - Based in Cairo, Egypt.
 
 ## Featured open source
