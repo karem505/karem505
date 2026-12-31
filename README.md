@@ -17,7 +17,7 @@
 
 ## About me
 
-- **AI Trainer & Consultant**: [corporate AI training](https://aboelmakarem.pro/ai-training) for employees and leadership teams in [Egypt](https://aboelmakarem.pro/corporate-ai-training-egypt), Saudi Arabia and the UAE, in Arabic or English, plus [digital transformation](https://aboelmakarem.pro/digital-transformation) consulting.
+- **AI Trainer & Consultant**: I teach [corporate AI workshops](https://aboelmakarem.pro/ai-training) in Arabic and English for teams in [Egypt](https://aboelmakarem.pro/corporate-ai-training-egypt), [Saudi Arabia](https://aboelmakarem.pro/ai-training/saudi-arabia) and the [UAE](https://aboelmakarem.pro/ai-training/uae). In the [leadership workshop](https://aboelmakarem.pro/ai-training/executives), managers compare supplier proposals and spot missing evidence before making a decision. [Trainee feedback](https://aboelmakarem.pro/ai-training#testimonials) · [Digital transformation consulting](https://aboelmakarem.pro/digital-transformation)
 - **Chief Technology Officer at [Ailigent](https://ailigent.ai)**: I lead the architecture, cloud and delivery of three production AI SaaS products: [Tornix.ai](https://tornix.ai) (AI project management with a CPM scheduling engine), [Oravex.app](https://oravex.app) (natural-language ERP on Odoo 18) and [Costra.net](https://costra.net) (AI construction cost estimation).
 - **Hands-on full-stack engineer** across TypeScript/Next.js, Python/FastAPI, Rust, Flutter/Dart and Qt/QML, with Docker, GitHub Actions and AWS for DevOps.
 - **AI agents and automation**: voice agents with LiveKit and the OpenAI Realtime API, MCP servers, Claude Code skills.
